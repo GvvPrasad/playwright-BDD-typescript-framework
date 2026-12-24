@@ -1,4 +1,4 @@
-Module.exports = {
+module.exports = {
   default: {
     // Specifies which supporting files Cucumber should load before executing scenarios
     require: [
@@ -7,7 +7,7 @@ Module.exports = {
     ],
     // Specifies where Cucumber feature files are located
     paths: ["features/**/*.feature"],
-    requiedModule: ["ts-node/register"],
+    requireModule: ["tsx/cjs"],
     // Specifies the output format of test execution
     format: [
         "progress-bar",
