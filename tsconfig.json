@@ -1,13 +1,13 @@
 {
   "compilerOptions": {
     "target": "ES2020",
-    "module": "CommonJS",
-    "moduleResolution": "node",
+    "moduleResolution": "node16",
+    "module": "Node16",
     "ignoreDeprecations": "6.0",
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true
   },
-  "include": ["src"],
-  "exclude": ["node_modules", "test-results", "playwright-report"]
+  "include": ["src/**/*.ts", "playwright.config.ts"],
+  "exclude": ["node_modules", ".features-gen", "test-results", "playwright-report"]
 }

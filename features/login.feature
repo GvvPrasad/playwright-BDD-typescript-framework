@@ -1,8 +1,13 @@
-Feature: Login Functionality
+Feature: User login Functionality
 
-Scenario: Login with valid details
+  As a registered user
+  I want to log in to the application
+  So that I can access my account successfully
 
-Given user is on login page
-When user enter valid username and password
-And cliks on login button
-Then user shouuld be navigated to dashboard page
+  @smoke @login
+  Scenario: Verify successful login with valid credentials
+    Given the user opens the application
+    When the user clicks on "menuItem" in the menu
+    Then the user should be navigated to "desiredPage"
+    When the user submit the login details
+    Then the user name is displayed in profile
