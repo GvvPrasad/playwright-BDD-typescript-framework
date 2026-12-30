@@ -20,22 +20,22 @@ When("the user clicks on {string} in the menu", async ({ page }, menuItem: strin
         await header.goToHomePage();
         break;
       case "products":
-        await header.goToHomePage();
+        await header.goToProductsPage();
         break;
       case "cart":
-        await header.goToHomePage();
+        await header.goToCartPage();
         break;
       case "signuplogin":
-        await header.goToHomePage();
+        await header.goToSignUpLoginPage();
         break;
       case "contactus":
-        await header.goToHomePage();
+        await header.goToContactUsPage();
         break;
       case "logout":
-        await header.goToHomePage();
+        await header.logoutUser();
         break;
       case "deleteAccount":
-        await header.goToHomePage();
+        await header.deletUser();
         break;
       default:
         throw new Error(`${menuValue} is not a valid item`);
