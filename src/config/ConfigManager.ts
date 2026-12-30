@@ -2,7 +2,7 @@ import dotenv from "dotenv";
 import { resolve } from "path";
 
 // Identify the execution environment variable named ENV from execution command 'ENV=dev npx cucumber-js'
-const environment = process.env.ENV?.trim() || "qa";
+const environment = process.env.ENV || "qa";
 // Construct the environment file path based on above ENV
 const envPath = resolve(__dirname, "..", "..", "envs", `.env.${environment}`.trim());
 /*
@@ -12,7 +12,7 @@ dotenv.config() method returns an object containing information about the loadin
 - result.error contains an error if the file couldn't be loaded or parsed
 */
 const result = dotenv.config({ path: envPath.trim() });
-if (result.error && (result.error as NodeJS.ErrnoException).code !== "ENOENT") {
+if (result.error) {
   throw result.error;
 }
 
