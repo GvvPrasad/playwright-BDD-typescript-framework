@@ -31,7 +31,7 @@ export default defineConfig({
     headless: false,
     
     // Populates context with given storage state.
-    storageState: 'state.json',
+    //storageState: 'state.json',
 
     // Capture screenshot after each test failure.
     screenshot: 'only-on-failure',
