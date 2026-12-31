@@ -13,7 +13,7 @@
 ## Folder structure
 - Create features folder
 - create src folder
-- create cucumber.js file in root
+- `tsconfig.json`
 
 <br/>
 
